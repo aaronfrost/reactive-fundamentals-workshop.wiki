@@ -4,8 +4,8 @@
 
 ## Instructors
 
-Brocchi - <a href="https://twitter.com/brocco" target="_blank">@brocco</a><BR>
-Frosty - <a href="https://twitter.com/aaronfrost" target="_blank">@aaronfrost</a>
+Brocchi - [@brocco](https://twitter.com/brocco)<BR>
+Frosty - [@aaronfrost](https://twitter.com/aaronfrost)
 
 ***
 
