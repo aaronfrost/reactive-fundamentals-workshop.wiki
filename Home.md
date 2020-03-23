@@ -4,7 +4,7 @@
 
 ## Instructors
 
-Brocchi - [@brocco](https://twitter.com/brocco)
+Brocchi - [@brocco](https://twitter.com/brocco)<BR>
 Frosty - [@aaronfrost](https://twitter.com/aaronfrost)
 
 ***
