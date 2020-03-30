@@ -16,6 +16,7 @@ Join our [LIVE CHAT](https://gitter.im/ng-conf/2020-reactive-fundamentals-worksh
 ## Setup instructions (for Day 2)
 
 Clone the repo that this wiki is attached to [here](https://github.com/aaronfrost/reactive-fundamentals-workshop)
+
 Once it is cloned, run:
 ```
 npm install
